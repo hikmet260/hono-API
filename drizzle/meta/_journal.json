@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1777478322573,
+      "tag": "0000_purple_iron_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1777479068020,
+      "tag": "0001_clumsy_rawhide_kid",
+      "breakpoints": true
+    }
+  ]
+}
